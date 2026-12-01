@@ -274,6 +274,31 @@
     }
    }
   },
+  "9ff4190e-f826-4b00-9f91-6580898c3f03": {
+   "ends": "2026-12-10T03:00:00+00:00",
+   "name": "LSE AU Presents \ufeff\ud83c\udf84 The LSE Sports Night CHRISTMAS PARTY at XOYO \ud83c\udf85 2026 \ud83c\udf85 ",
+   "opts": {
+    "17ef4acf-a22a-44f9-a9b7-dcbe5edb6c51": {
+     "notified_at": "2026-12-01T19:35:41.530901+00:00",
+     "st": "available"
+    },
+    "6fa22528-c1ab-457a-8308-42d4be20cb1d": {
+     "st": "not_started"
+    },
+    "79ecd44e-0bf4-4abd-b321-290bdb4c0af0": {
+     "st": "not_started"
+    },
+    "bd77066d-0a4c-4db4-b2b1-86d972bdc42e": {
+     "st": "not_started"
+    },
+    "d9290e17-ef44-415f-b891-c47b4afd5d00": {
+     "st": "not_started"
+    },
+    "ed37de9d-40a5-4916-b09a-66cc56031f60": {
+     "st": "not_started"
+    }
+   }
+  },
   "cc72b5d5-1485-4d1a-89b0-72af8af73f93": {
    "ends": "2026-12-09T04:00:00+00:00",
    "name": "THE END OF YEAR RAVE @ FABRIC!",
