@@ -178,22 +178,27 @@
    "opts": {
     "17ef4acf-a22a-44f9-a9b7-dcbe5edb6c51": {
      "notified_at": "2026-12-01T19:35:41.530901+00:00",
-     "st": "off_sale"
+     "st": "completed"
     },
     "6fa22528-c1ab-457a-8308-42d4be20cb1d": {
-     "st": "not_started"
+     "notified_at": "2026-12-05T10:00:25.558243+00:00",
+     "st": "available"
     },
     "79ecd44e-0bf4-4abd-b321-290bdb4c0af0": {
-     "st": "not_started"
+     "notified_at": "2026-12-05T10:00:25.558243+00:00",
+     "st": "available"
     },
     "bd77066d-0a4c-4db4-b2b1-86d972bdc42e": {
-     "st": "not_started"
+     "notified_at": "2026-12-05T10:00:25.558243+00:00",
+     "st": "available"
     },
     "d9290e17-ef44-415f-b891-c47b4afd5d00": {
-     "st": "not_started"
+     "notified_at": "2026-12-05T10:00:25.558243+00:00",
+     "st": "available"
     },
     "ed37de9d-40a5-4916-b09a-66cc56031f60": {
-     "st": "not_started"
+     "notified_at": "2026-12-05T10:00:25.558243+00:00",
+     "st": "available"
     }
    }
   },
