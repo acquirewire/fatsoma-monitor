@@ -4,6 +4,48 @@
   "London Halloween club nights"
  ],
  "events": {
+  "24a3c5e3-249d-475d-8f94-f2aac0d6e931": {
+   "ends": "2027-01-06T04:00:00+00:00",
+   "name": "Ministry of Sound, Milkshake - The Official 2027 Opening Party \ud83d\udd25",
+   "opts": {
+    "5286d42e-7f0e-43da-9d26-e4693708cfc3": {
+     "notified_at": "2026-12-15T12:47:43.578384+00:00",
+     "st": "available"
+    },
+    "52c6d84a-3ce3-436b-81de-0aa14e295a5d": {
+     "notified_at": "2026-12-15T12:47:43.578384+00:00",
+     "st": "available"
+    },
+    "6a3873b1-1b1c-4022-92cf-6a78bc1ff593": {
+     "notified_at": "2026-12-15T12:47:43.578384+00:00",
+     "st": "available"
+    },
+    "72cc0fd8-db38-4b6f-9426-d4d85f24a5c2": {
+     "notified_at": "2026-12-15T12:47:43.578384+00:00",
+     "st": "available"
+    },
+    "7a69baa9-ab70-4639-b31f-472d9f873202": {
+     "notified_at": "2026-12-15T12:47:43.578384+00:00",
+     "st": "available"
+    },
+    "7b79dc3d-0b88-4b03-985c-1aaab6d68a19": {
+     "notified_at": "2026-12-15T12:47:43.578384+00:00",
+     "st": "available"
+    },
+    "9fbabe5a-9d91-46e4-9b24-25fc170f100d": {
+     "notified_at": "2026-12-15T12:47:43.578384+00:00",
+     "st": "available"
+    },
+    "a260f6ee-3b9c-414b-b8a1-20b11d90cd42": {
+     "notified_at": "2026-12-15T12:47:43.578384+00:00",
+     "st": "available"
+    },
+    "e1081f6b-942c-4b48-8989-c118bb8f6e38": {
+     "notified_at": "2026-12-15T12:47:43.578384+00:00",
+     "st": "available"
+    }
+   }
+  },
   "478cb64b-7615-492c-b09d-51449c6f9214": {
    "ends": "2026-12-16T04:00:00+00:00",
    "name": "Milkshake, Ministry of Sound Official Closing Party 2026 \u2763\ufe0f ",
